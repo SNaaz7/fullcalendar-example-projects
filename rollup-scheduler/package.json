@@ -5,7 +5,7 @@
   "license": "ISC",
   "author": "Adam Shaw <arshaw@arshaw.com> (http://arshaw.com/)",
   "scripts": {
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "watch": "rollup -c --watch",
     "clean": "rm -rf dist"
   },

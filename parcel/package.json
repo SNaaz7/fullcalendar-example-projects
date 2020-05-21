@@ -5,7 +5,7 @@
   "license": "ISC",
   "author": "Adam Shaw <arshaw@arshaw.com> (http://arshaw.com/)",
   "scripts": {
-    "build": "parcel build src/index.html --public-url ./",
+    "build": "node init && parcel build src/index.html --public-url ./",
     "watch": "parcel src/index.html",
     "clean": "rm -rf dist .cache"
   },

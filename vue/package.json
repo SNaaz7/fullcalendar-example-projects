@@ -5,9 +5,9 @@
   "license": "ISC",
   "scripts": {
     "clean": "rm -rf dist",
-    "build": "webpack",
+    "build": "node init && webpack",
     "watch": "webpack --watch",
-    "start": "webpack-dev-server --open"
+    "start": "node init && webpack-dev-server --open"
   },
   "dependencies": {
     "@fullcalendar/daygrid": "5.0.0-beta.3",
